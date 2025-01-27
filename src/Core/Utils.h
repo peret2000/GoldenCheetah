@@ -70,6 +70,10 @@ namespace Utils
     // media
     bool isImage(QString);
 
+    // energy saving in Train view
+    void preventSleep();
+    void allowSleep();
+
     // delete a file, but only when it is directly in the temporary folder and its name matches the wildcard
     bool removeTempFile(const QString &path, const QString &wildcard);
 
