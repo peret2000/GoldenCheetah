@@ -138,7 +138,7 @@ RideCacheModel::itemChanged(RideItem *item)
     }
     //XXX hack to get the navigator to redraw
     if (context->tab) {
-        AbstractView *view = context->tab->view(1);
+        AbstractView *view = context->tab->view(GcViewType::VIEW_ANALYSIS);
         if (view != nullptr && view->sidebar() != nullptr) {
             view->sidebar()->update();
         }

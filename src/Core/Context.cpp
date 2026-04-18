@@ -143,6 +143,7 @@ bool Context::isValid(Context *p) { return p != NULL &&_contexts.contains(p); }
 
 Context::Context(MainWindow *mainWindow): mainWindow(mainWindow)
 {
+    viewType = GcViewType::NO_VIEW_SET;
     connect(this, SIGNAL(loadProgress(QString, double)), mainWindow, SLOT(loadProgress(QString, double)));
 
     // WebEngineProfile - cookies and storage
