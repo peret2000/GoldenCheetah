@@ -224,6 +224,7 @@ if $MERGECODE; then
 	merge origin/train_geolocation_widget
 	merge origin/equipment_view
 	merge origin/pr-html4activities-view-mirror
+	merge origin/pr-getDateTime-python-function
 
 	echo "----- Skipped branches: ${#MERGE_FAILED[@]} -----" | tee -a $LOGFILE
 	if [[ ${#MERGE_FAILED[@]} -gt 0 ]]; then
